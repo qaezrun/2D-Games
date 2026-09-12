@@ -1,5 +1,3 @@
-# My Godot Project
-
 ## Godot Version Requirement
 This project is built with **Godot v3.5.2 (64-bit)**. To ensure full compatibility and avoid issues, you **must use this version**. Using other versions may break scenes, scripts, or features.
 
